@@ -34,6 +34,14 @@
 // its own /output:  mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 // Serve the game itself while developing with `node serve.ts`, then
 // open http://localhost:8080 in a desktop browser.
+//
+// The four screenshots came from the game itself, not from a camera
+// pointed at a screen: the game has its own shot modes
+// (?shot=start|play|ring|end, seed fixed to 1), so each picture shows
+// the same valley, the same plane and the same light every time the
+// hand-in is rebuilt. A screenshot that could drift between runs
+// would make the dossier lie about the game; a fixed seed keeps the
+// pictures honest.
 
 import * as fs from "node:fs";
 import * as path from "node:path";
